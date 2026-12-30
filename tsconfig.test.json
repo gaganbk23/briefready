@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {"noEmit":false,"incremental":false,"module":"nodenext","moduleResolution":"nodenext","isolatedModules":false,"rootDir":".","outDir":".test-build","types":["node"],"plugins":[]},
+  "include": ["tests/**/*.ts"]
+}

@@ -1,0 +1,8 @@
+import { Inter, Manrope } from "next/font/google";
+import "./globals.css";
+const inter = Inter({ subsets: ["latin", "latin-ext"], variable: "--font-inter", display: "swap" });
+const manrope = Manrope({ subsets: ["latin", "latin-ext"], variable: "--font-manrope", display: "swap" });
+export const metadata = { title: "BriefReady", description: "Client request to clear project brief" };
+export default function Layout({ children }: { children: React.ReactNode }) {
+  return (<html lang="en" className={`${inter.variable} ${manrope.variable}`}><body>{children}</body></html>);
+}

@@ -1,0 +1,31 @@
+{
+  "name": "briefready",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "tsc -p tsconfig.test.json && node --test .test-build/tests/request.test.js .test-build/tests/detection.test.js .test-build/tests/content.test.js .test-build/tests/planning.test.js .test-build/tests/ownership.test.js .test-build/tests/acceptance.test.js .test-build/tests/classification.test.js .test-build/tests/analysis.test.js .test-build/tests/evidenceView.test.js .test-build/tests/highlight.test.js .test-build/tests/conflicts.test.js .test-build/tests/filters.test.js .test-build/tests/projectBrief.test.js .test-build/tests/briefEdits.test.js .test-build/tests/checklist.test.js .test-build/tests/export.test.js .test-build/tests/clientQuestions.test.js .test-build/tests/answerOptions.test.js .test-build/tests/questionSnapshot.test.js .test-build/tests/copyQuestions.test.js .test-build/tests/clientReply.test.js .test-build/tests/parseAnswers.test.js .test-build/tests/analyzeReply.test.js .test-build/tests/proposals.test.js .test-build/tests/review.test.js .test-build/tests/history.test.js .test-build/tests/apply.test.js .test-build/tests/checklistSync.test.js .test-build/tests/regression9a.test.js .test-build/tests/reliability9b.test.js .test-build/tests/security.test.js .test-build/tests/accessibility.test.js"
+  },
+  "dependencies": {
+    "next": "^15",
+    "react": "^19",
+    "react-dom": "^19",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/node": "^22",
+    "tailwindcss": "^4",
+    "@tailwindcss/postcss": "^4"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "overrides": {
+    "postcss": "^8.5.23"
+  }
+}
